@@ -1,4 +1,12 @@
-The repository provides a collection of lessons for teaching AI to students who have completed 9th grade.
+# AI4All
+This is an education repository that aims to teach AI and Machine Learning using images.
+
+The website provides Google Colab notebooks used in a workshop focused on teaching middle-school and high-school students to program AI models using Python. The website provides material for two major projects. The first project involved the creation of a digital color video using hexadecimal (see Session 8 below). The second project was to train multiple AI models (see Session 16 below).  
+
+The workshop was co-sponsored by CYENS, the IEEE Signal Processing Society, and the Cyprus Section of the IEEE Signal Processing Society. 
+
+To run the tutorials, you will need a free Gmail account. To run the tutorials, you will only need to click on the links below. If you need a video introduction on how to run Google Colab notebooks, you can use 
+[Google Colab tutorial](https://www.youtube.com/watch?v=RLYoEyIHL6A). 
 
 # Course goals
 - Foundational concepts of Neural Networks and modern AI.
