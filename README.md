@@ -9,7 +9,7 @@ To run the tutorials, you will need a free Gmail account. To run the tutorials, 
 [Google Colab tutorial](https://www.youtube.com/watch?v=RLYoEyIHL6A). 
 
 <p align="center">
-  <img src="CYENS.png" alt="CYENS Summer School 2026 – AI for All" width="600">
+  <img src="CYENS.png" alt="CYENS Summer School 2026 – AI for All" width="500">
 </p>
 
 # Course goals
