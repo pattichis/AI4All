@@ -1,7 +1,8 @@
 # AI4All
-This education repository aims to teach AI and Machine Learning using images.
+This education repository teaches AI and Machine Learning using image datasets.
 
-The website provides Google Colab notebooks for a workshop that teaches middle-school and high-school students to program AI models in Python. The website provides material for two major projects. The first project involved creating a digital color video using hexadecimal (see Session 8 below). The second project was to train multiple AI models (see Session 16 below).  
+The website provides Google Colab notebooks for a workshop that teaches middle-school and high-school students to program AI models in Python. The website provides material for two major projects. The first project involved creating a digital color video using hexadecimal. The second project is about training CNNs and multilayer perceptron models. The repo also covers basic mathematical concepts for understanding Neural Networks and includes a final session on generative AI models.
+
 
 CYENS, the IEEE Signal Processing Society, and the Cyprus Section of the IEEE Signal Processing Society co-sponsored the workshop. 
 
