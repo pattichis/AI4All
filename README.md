@@ -3,11 +3,25 @@ This education repository teaches AI and Machine Learning using image datasets.
 
 The website provides Google Colab notebooks for a workshop that teaches middle-school and high-school students to program AI models in Python. The website provides material for two major projects. The first project involved creating a digital color video using hexadecimal. The second project is about training CNNs and multilayer perceptron models. The repo also covers basic mathematical concepts for understanding Neural Networks and includes a final session on generative AI models.
 
-
 CYENS, the IEEE Signal Processing Society, and the Cyprus Section of the IEEE Signal Processing Society co-sponsored the workshop. 
 
 To run the tutorials, you will need a free Gmail account. To run the tutorials, click the links below. If you need a video introduction on how to run Google Colab notebooks, you can use 
 [Google Colab tutorial](https://www.youtube.com/watch?v=RLYoEyIHL6A). 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24693859.svg)](https://doi.org/10.5281/zenodo.24693859)
+
+## How to cite
+
+If you use this material, please cite:
+
+**IEEE**
+
+M. S. Pattichis, *pattichis/AI4All: AI4All*, v1.0.0. Zenodo, Nov. 30, 2026. doi: 10.5281/zenodo.24693859. [Online]. Available: https://github.com/pattichis/AI4All
+
+**APA**
+
+Pattichis, M. S. (2026). *pattichis/AI4All: AI4All* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24693859
+
 
 <p align="center">
   <img src="CYENS.png" alt="CYENS Summer School 2026 – AI for All" width="500">
