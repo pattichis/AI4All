@@ -8,6 +8,8 @@ CYENS, the IEEE Signal Processing Society, and the Cyprus Section of the IEEE Si
 To run the tutorials, you will need a free Gmail account. To run the tutorials, click the links below. If you need a video introduction on how to run Google Colab notebooks, you can use 
 [Google Colab tutorial](https://www.youtube.com/watch?v=RLYoEyIHL6A). 
 
+![CYENS Summer School](CYENS.jpg)
+
 # Course goals
 - Foundational concepts of Neural Networks and modern AI.
 - Introduce Python, NumPy, and PyTorch.
