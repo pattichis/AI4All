@@ -1,11 +1,11 @@
 # AI4All
-This is an education repository that aims to teach AI and Machine Learning using images.
+This education repository aims to teach AI and Machine Learning using images.
 
-The website provides Google Colab notebooks used in a workshop focused on teaching middle-school and high-school students to program AI models using Python. The website provides material for two major projects. The first project involved the creation of a digital color video using hexadecimal (see Session 8 below). The second project was to train multiple AI models (see Session 16 below).  
+The website provides Google Colab notebooks for a workshop that teaches middle-school and high-school students to program AI models in Python. The website provides material for two major projects. The first project involved creating a digital color video using hexadecimal (see Session 8 below). The second project was to train multiple AI models (see Session 16 below).  
 
-The workshop was co-sponsored by CYENS, the IEEE Signal Processing Society, and the Cyprus Section of the IEEE Signal Processing Society. 
+CYENS, the IEEE Signal Processing Society, and the Cyprus Section of the IEEE Signal Processing Society co-sponsored the workshop. 
 
-To run the tutorials, you will need a free Gmail account. To run the tutorials, you will only need to click on the links below. If you need a video introduction on how to run Google Colab notebooks, you can use 
+To run the tutorials, you will need a free Gmail account. To run the tutorials, click the links below. If you need a video introduction on how to run Google Colab notebooks, you can use 
 [Google Colab tutorial](https://www.youtube.com/watch?v=RLYoEyIHL6A). 
 
 # Course goals
@@ -15,7 +15,7 @@ To run the tutorials, you will need a free Gmail account. To run the tutorials, 
 - Introduce Python for building, training, and testing AI systems.
 - Introduce Generative AI concepts.
 
-# Pre-questionnaire (blocked after implementation)
+# Pre-questionnaire (not used after implementation)
 [Complete pre-questionnaire form](https://forms.gle/Cy3YWEmCSwsgcCon9)
 
 # Groups forming activity
@@ -70,7 +70,7 @@ To run the tutorials, you will need a free Gmail account. To run the tutorials, 
 * [Auto-encoder material](https://github.com/pattichis/AI4All/blob/main/Autoencoders.ipynb)
 
 
-# Post-questionnaire (blocked after implementation)
+# Post-questionnaire (not used after implementation)
 [Complete post-questionnaire form](https://forms.gle/oVJ3D9G8R4bwhfkC9).
 
 # Additional information
